@@ -15,5 +15,6 @@
 13. [Khan Academy – Algorithms](https://www.khanacademy.org/computing/computer-science/algorithms) – Beginner-friendly visual explanations and quizzes.  
 14. [SolveLogs](https://solvelogs.com/) – Interactive DSA lessons with step-by-step visual tracers and Python, C++, and Java implementations.  
 15. [ntree.ai](https://ntree.ai) – Line-by-line code visualiser that runs code in a real debugger and draws the state of the program at each line with data structures, with popular DSA problems and solutions.
+16. [bigonotes](https://bigonotes.com/dsa/) – Free DSA notes grouped by pattern (sliding window, two pointers, DP, graphs) with Python templates, a NeetCode 150 roadmap and a short revision version of every note.
 
 
